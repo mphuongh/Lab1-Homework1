@@ -1,0 +1,363 @@
+@import url("https://fonts.googleapis.com/css?family=Montserrat");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  background-color: #f0f2f5;
+  color: #fff;
+}
+
+/* ---------- Resume container ---------- */
+.resume {
+  display: flex;
+  max-width: 1000px;
+  margin: 40px auto;
+  background-color: #1a237e;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- Left column (base info) ---------- */
+.base {
+  width: 30%;
+  background-color: #283593;
+  padding: 25px;
+}
+
+.profile {
+  background-color: #ffb300;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.profile .photo i {
+  font-size: 80px;
+  color: #283593;
+  margin-bottom: 10px;
+}
+
+.profile .info .name {
+  font-size: 22px;
+  color: #1a237e;
+}
+
+.profile .info .job {
+  font-size: 18px;
+  color: #283593;
+  margin-top: 5px;
+}
+
+.about,
+.contact,
+.follow {
+  margin-top: 25px;
+}
+
+.about h3,
+.contact h3,
+.follow h3 {
+  color: #ffb300;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* ---------- Contact ---------- */
+.contact div {
+  margin-bottom: 8px;
+}
+
+.contact i {
+  width: 20px;
+  text-align: center;
+  margin-right: 8px;
+  color: #ffb300;
+}
+
+.contact a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  color: #fdd835;
+}
+
+/* ---------- Follow ---------- */
+.follow .box {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.follow i {
+  font-size: 24px;
+  background: #ffb300;
+  color: #283593;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  border-radius: 50%;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+.follow i:hover {
+  background: #fdd835;
+  transform: scale(1.1);
+}
+
+/* ---------- Right column (function part) ---------- */
+.func {
+  width: 70%;
+  background-color: #303f9f;
+  padding: 25px;
+}
+
+.func h3 {
+  color: #ffb300;
+  margin-bottom: 10px;
+}
+
+.func h3 i {
+  background-color: #ffb300;
+  color: #303f9f;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  margin-right: 6px;
+}
+
+/* ---------- Work & Education ---------- */
+.work,
+.edu {
+  margin-bottom: 20px;
+}
+
+.work ul,
+.edu ul {
+  list-style: none;
+}
+
+.work li,
+.edu li {
+  margin-bottom: 10px;
+  padding-left: 10px;
+  border-left: 3px solid #ffb300;
+}
+
+.work span,
+.edu span {
+  font-weight: bold;
+  color: #fff;
+}
+
+.work small,
+.edu small {
+  display: block;
+  opacity: 0.8;
+  color: #fdd835;
+}
+
+/* ---------- Programming Skills ---------- */
+.skills-prog {
+  background: #3949ab;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.skills-prog ul {
+  list-style: none;
+}
+
+.skills-prog li {
+  margin-bottom: 8px;
+}
+
+.skills-prog span {
+  display: inline-block;
+  width: 120px;
+}
+
+.skills-bar {
+  display: inline-block;
+  height: 6px;
+  width: 60%;
+  background: #fff;
+  border-radius: 4px;
+  position: relative;
+}
+
+.skills-bar .bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  background: #ffb300;
+  width: 60%;
+  border-radius: 4px;
+}
+
+/* ---------- Software Skills ---------- */
+.skills-soft {
+  background: #3949ab;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.skills-soft ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  text-align: center;
+}
+
+.skills-soft li {
+  width: 22%;
+}
+
+.skills-soft span {
+  display: block;
+  margin-top: 8px;
+}
+
+/* ===== Interests (Sở thích) ===== */
+.interests {
+  background: #283593;
+  margin-top: 15px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.interests h3 {
+  color: #ffb300;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.interests-items {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  text-align: center;
+}
+
+/* Icon + chữ mỗi mục */
+.interests-items div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  transition: all 0.3s;
+}
+
+/* Icon */
+.interests-items div i {
+  font-size: 38px;
+  color: #ffb300;
+  margin-bottom: 8px;
+  transition: transform 0.3s;
+}
+
+/* Chữ dưới icon */
+.interests-items div span {
+  color: #fff;
+  font-weight: bold;
+  font-size: 14px;
+  margin-top: 4px;
+  text-transform: capitalize;
+}
+
+/* Hover hiệu ứng: icon phóng to nhẹ, chữ sáng hơn */
+.interests-items div:hover i {
+  transform: scale(1.2);
+  color: #ffd54f;
+}
+
+.interests-items div:hover span {
+  color: #fff59d;
+}
+
+/* ===== Software Skills (Vòng tròn kỹ năng) ===== */
+.skills-soft {
+  background: #283593;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+.skills-soft ul {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.skills-soft ul li {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+
+/* Vòng tròn */
+.skills-soft ul li svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+  overflow: visible;
+}
+
+.skills-soft ul li svg circle {
+  fill: none;
+  stroke: #e0e0e0;
+  stroke-width: 8;
+}
+
+.skills-soft ul li svg .cbar {
+  fill: none;
+  stroke: #ffb300;
+  stroke-width: 8;
+  stroke-linecap: round;
+  stroke-dasharray: 283;
+  stroke-dashoffset: 283;
+  transition: stroke-dashoffset 1s linear;
+}
+
+/* Chữ giữa vòng — căn giữa tuyệt đối */
+.skills-soft ul li span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -48%); /* chỉnh nhẹ xuống 2% để đúng tâm */
+  color: #fff;
+  font-weight: bold;
+  font-size: 14px;
+  text-align: center;
+  pointer-events: none;
+  text-transform: capitalize;
+}
+.profile {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 1s ease;
+}
+
+.profile.show {
+  opacity: 1;
+  transform: translateY(0);
+}
